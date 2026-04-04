@@ -1,0 +1,226 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B9463F3-56C4-EABB-C90A-90D4E161F2B8}|PetCareManager.Data\\PetCareManager.Data.csproj|c:\\users\\bojid\\desktop\\semester 6\\\u043F\u0441\\petcaremanager\\petcaremanager.data\\sqlserver\\sqlserverappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B9463F3-56C4-EABB-C90A-90D4E161F2B8}|PetCareManager.Data\\PetCareManager.Data.csproj|solutionrelative:petcaremanager.data\\sqlserver\\sqlserverappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B63E206B-8F1B-C98F-DC51-E5F857A51816}|PetCareManager.Avalonia\\PetCareManager.Avalonia.csproj|c:\\users\\bojid\\desktop\\semester 6\\\u043F\u0441\\petcaremanager\\petcaremanager.avalonia\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{B63E206B-8F1B-C98F-DC51-E5F857A51816}|PetCareManager.Avalonia\\PetCareManager.Avalonia.csproj|solutionrelative:petcaremanager.avalonia\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B9463F3-56C4-EABB-C90A-90D4E161F2B8}|PetCareManager.Data\\PetCareManager.Data.csproj|c:\\users\\bojid\\desktop\\semester 6\\\u043F\u0441\\petcaremanager\\petcaremanager.data\\petcaremanagerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B9463F3-56C4-EABB-C90A-90D4E161F2B8}|PetCareManager.Data\\PetCareManager.Data.csproj|solutionrelative:petcaremanager.data\\petcaremanagerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B63E206B-8F1B-C98F-DC51-E5F857A51816}|PetCareManager.Avalonia\\PetCareManager.Avalonia.csproj|c:\\users\\bojid\\desktop\\semester 6\\\u043F\u0441\\petcaremanager\\petcaremanager.avalonia\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B63E206B-8F1B-C98F-DC51-E5F857A51816}|PetCareManager.Avalonia\\PetCareManager.Avalonia.csproj|solutionrelative:petcaremanager.avalonia\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B63E206B-8F1B-C98F-DC51-E5F857A51816}|PetCareManager.Avalonia\\PetCareManager.Avalonia.csproj|c:\\users\\bojid\\desktop\\semester 6\\\u043F\u0441\\petcaremanager\\petcaremanager.avalonia\\views\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B63E206B-8F1B-C98F-DC51-E5F857A51816}|PetCareManager.Avalonia\\PetCareManager.Avalonia.csproj|solutionrelative:petcaremanager.avalonia\\views\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B63E206B-8F1B-C98F-DC51-E5F857A51816}|PetCareManager.Avalonia\\PetCareManager.Avalonia.csproj|c:\\users\\bojid\\desktop\\semester 6\\\u043F\u0441\\petcaremanager\\petcaremanager.avalonia\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{B63E206B-8F1B-C98F-DC51-E5F857A51816}|PetCareManager.Avalonia\\PetCareManager.Avalonia.csproj|solutionrelative:petcaremanager.avalonia\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FE1FC7C-89D4-45AB-477A-090FEE0E1806}|PetCareManager.Core\\PetCareManager.Core.csproj|c:\\users\\bojid\\desktop\\semester 6\\\u043F\u0441\\petcaremanager\\petcaremanager.core\\viewmodels\\dynamicfiltersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FE1FC7C-89D4-45AB-477A-090FEE0E1806}|PetCareManager.Core\\PetCareManager.Core.csproj|solutionrelative:petcaremanager.core\\viewmodels\\dynamicfiltersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B9463F3-56C4-EABB-C90A-90D4E161F2B8}|PetCareManager.Data\\PetCareManager.Data.csproj|c:\\users\\bojid\\desktop\\semester 6\\\u043F\u0441\\petcaremanager\\petcaremanager.data\\sqlite\\sqliteappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B9463F3-56C4-EABB-C90A-90D4E161F2B8}|PetCareManager.Data\\PetCareManager.Data.csproj|solutionrelative:petcaremanager.data\\sqlite\\sqliteappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2895108B-A899-1ADE-6D18-13674674BE14}|PetCareManager.WPF\\PetCareManager.WPF.csproj|c:\\users\\bojid\\desktop\\semester 6\\\u043F\u0441\\petcaremanager\\petcaremanager.wpf\\controls\\dynamicfiltercontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2895108B-A899-1ADE-6D18-13674674BE14}|PetCareManager.WPF\\PetCareManager.WPF.csproj|solutionrelative:petcaremanager.wpf\\controls\\dynamicfiltercontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B9463F3-56C4-EABB-C90A-90D4E161F2B8}|PetCareManager.Data\\PetCareManager.Data.csproj|c:\\users\\bojid\\desktop\\semester 6\\\u043F\u0441\\petcaremanager\\petcaremanager.data\\repositoryfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B9463F3-56C4-EABB-C90A-90D4E161F2B8}|PetCareManager.Data\\PetCareManager.Data.csproj|solutionrelative:petcaremanager.data\\repositoryfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B9463F3-56C4-EABB-C90A-90D4E161F2B8}|PetCareManager.Data\\PetCareManager.Data.csproj|c:\\users\\bojid\\desktop\\semester 6\\\u043F\u0441\\petcaremanager\\petcaremanager.data\\sqlite\\sqliteownerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B9463F3-56C4-EABB-C90A-90D4E161F2B8}|PetCareManager.Data\\PetCareManager.Data.csproj|solutionrelative:petcaremanager.data\\sqlite\\sqliteownerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SqlServerAppointmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Data\\SqlServer\\SqlServerAppointmentRepository.cs",
+              "RelativeDocumentMoniker": "PetCareManager.Data\\SqlServer\\SqlServerAppointmentRepository.cs",
+              "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Data\\SqlServer\\SqlServerAppointmentRepository.cs",
+              "RelativeToolTip": "PetCareManager.Data\\SqlServer\\SqlServerAppointmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T20:42:33.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PetCareManagerDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Data\\PetCareManagerDbContext.cs",
+              "RelativeDocumentMoniker": "PetCareManager.Data\\PetCareManagerDbContext.cs",
+              "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Data\\PetCareManagerDbContext.cs",
+              "RelativeToolTip": "PetCareManager.Data\\PetCareManagerDbContext.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowE4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T20:36:08.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Avalonia\\Views\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "PetCareManager.Avalonia\\Views\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Avalonia\\Views\\MainWindow.axaml",
+              "RelativeToolTip": "PetCareManager.Avalonia\\Views\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-04T19:37:35.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Avalonia\\App.axaml.cs",
+              "RelativeDocumentMoniker": "PetCareManager.Avalonia\\App.axaml.cs",
+              "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Avalonia\\App.axaml.cs",
+              "RelativeToolTip": "PetCareManager.Avalonia\\App.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswCgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T20:05:24.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Avalonia\\Views\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PetCareManager.Avalonia\\Views\\MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Avalonia\\Views\\MainWindow.axaml.cs",
+              "RelativeToolTip": "PetCareManager.Avalonia\\Views\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T19:42:36.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.axaml",
+              "DocumentMoniker": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Avalonia\\App.axaml",
+              "RelativeDocumentMoniker": "PetCareManager.Avalonia\\App.axaml",
+              "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Avalonia\\App.axaml",
+              "RelativeToolTip": "PetCareManager.Avalonia\\App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-04T19:35:55.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SQLiteAppointmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Data\\SQLite\\SQLiteAppointmentRepository.cs",
+              "RelativeDocumentMoniker": "PetCareManager.Data\\SQLite\\SQLiteAppointmentRepository.cs",
+              "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Data\\SQLite\\SQLiteAppointmentRepository.cs",
+              "RelativeToolTip": "PetCareManager.Data\\SQLite\\SQLiteAppointmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T19:14:39.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DynamicFiltersViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Core\\ViewModels\\DynamicFiltersViewModel.cs",
+              "RelativeDocumentMoniker": "PetCareManager.Core\\ViewModels\\DynamicFiltersViewModel.cs",
+              "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Core\\ViewModels\\DynamicFiltersViewModel.cs",
+              "RelativeToolTip": "PetCareManager.Core\\ViewModels\\DynamicFiltersViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T19:00:08.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DynamicFilterControl.xaml",
+              "DocumentMoniker": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.WPF\\Controls\\DynamicFilterControl.xaml",
+              "RelativeDocumentMoniker": "PetCareManager.WPF\\Controls\\DynamicFilterControl.xaml",
+              "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.WPF\\Controls\\DynamicFilterControl.xaml",
+              "RelativeToolTip": "PetCareManager.WPF\\Controls\\DynamicFilterControl.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-04T18:56:48.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RepositoryFactory.cs",
+              "DocumentMoniker": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Data\\RepositoryFactory.cs",
+              "RelativeDocumentMoniker": "PetCareManager.Data\\RepositoryFactory.cs",
+              "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Data\\RepositoryFactory.cs",
+              "RelativeToolTip": "PetCareManager.Data\\RepositoryFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T13:10:27.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SQLiteOwnerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Data\\SQLite\\SQLiteOwnerRepository.cs",
+              "RelativeDocumentMoniker": "PetCareManager.Data\\SQLite\\SQLiteOwnerRepository.cs",
+              "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Data\\SQLite\\SQLiteOwnerRepository.cs",
+              "RelativeToolTip": "PetCareManager.Data\\SQLite\\SQLiteOwnerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T12:59:11.561Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

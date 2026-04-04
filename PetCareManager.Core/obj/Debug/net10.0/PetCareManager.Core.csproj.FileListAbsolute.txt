@@ -1,0 +1,11 @@
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\obj\Debug\net10.0\PetCareManager.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\obj\Debug\net10.0\PetCareManager.Core.AssemblyInfoInputs.cache
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\obj\Debug\net10.0\PetCareManager.Core.AssemblyInfo.cs
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\obj\Debug\net10.0\PetCareManager.Core.csproj.CoreCompileInputs.cache
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\bin\Debug\net10.0\PetCareManager.Core.deps.json
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\bin\Debug\net10.0\PetCareManager.Core.dll
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\bin\Debug\net10.0\PetCareManager.Core.pdb
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\obj\Debug\net10.0\PetCareManager.Core.dll
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\obj\Debug\net10.0\refint\PetCareManager.Core.dll
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\obj\Debug\net10.0\PetCareManager.Core.pdb
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\obj\Debug\net10.0\ref\PetCareManager.Core.dll

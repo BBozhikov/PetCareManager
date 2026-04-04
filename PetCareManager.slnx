@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PetCareManager.Avalonia/PetCareManager.Avalonia.csproj" />
+  <Project Path="PetCareManager.Core/PetCareManager.Core.csproj" />
+  <Project Path="PetCareManager.Data/PetCareManager.Data.csproj" />
+  <Project Path="PetCareManager.WPF/PetCareManager.WPF.csproj" />
+</Solution>

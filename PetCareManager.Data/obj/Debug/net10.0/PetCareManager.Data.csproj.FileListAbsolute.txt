@@ -1,0 +1,17 @@
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\obj\Debug\net10.0\PetCareManager.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\obj\Debug\net10.0\PetCareManager.Data.AssemblyInfoInputs.cache
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\obj\Debug\net10.0\PetCareManager.Data.AssemblyInfo.cs
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\obj\Debug\net10.0\PetCareManager.Data.csproj.CoreCompileInputs.cache
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\bin\Debug\net10.0\PetCareManager.Data.deps.json
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\bin\Debug\net10.0\PetCareManager.Data.dll
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\bin\Debug\net10.0\PetCareManager.Data.pdb
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\bin\Debug\net10.0\PetCareManager.Core.dll
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\bin\Debug\net10.0\PetCareManager.Core.pdb
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\obj\Debug\net10.0\PetCareManager.Data.csproj.AssemblyReference.cache
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\obj\Debug\net10.0\PetCareM.24BD195C.Up2Date
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\obj\Debug\net10.0\PetCareManager.Data.dll
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\obj\Debug\net10.0\refint\PetCareManager.Data.dll
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\obj\Debug\net10.0\PetCareManager.Data.pdb
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\obj\Debug\net10.0\ref\PetCareManager.Data.dll
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\bin\Debug\net10.0\PetCareManager.Data.runtimeconfig.json
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\obj\Debug\net10.0\PetCareManager.Data.genruntimeconfig.cache

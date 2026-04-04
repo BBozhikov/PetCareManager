@@ -1,0 +1,166 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        x:Class="PetCareManager.Avalonia.Views.MainWindow"
+        x:CompileBindings="False"
+        mc:Ignorable="d"
+        Width="1000"
+        Height="700"
+        Title="Pet Care Manager - Avalonia">
+
+    <Grid RowDefinitions="*,Auto">
+        <TabControl Grid.Row="0" Margin="10">
+
+            <TabItem Header="Owners">
+                <Grid RowDefinitions="Auto,Auto,*" Margin="10">
+                    <Border BorderThickness="1" Padding="10" Margin="0,0,0,10">
+                        <StackPanel Spacing="8">
+                            <TextBlock Text="Filters" FontWeight="Bold" Margin="0,0,0,6"/>
+
+                            <Grid ColumnDefinitions="150,220">
+                                <TextBlock Text="First Name" VerticalAlignment="Center"/>
+                                <TextBox Grid.Column="1"
+                                         Text="{Binding OwnersTab.Filters.Fields[0].Value}" />
+                            </Grid>
+
+                            <Grid ColumnDefinitions="150,220">
+                                <TextBlock Text="Last Name" VerticalAlignment="Center"/>
+                                <TextBox Grid.Column="1"
+                                         Text="{Binding OwnersTab.Filters.Fields[1].Value}" />
+                            </Grid>
+
+                            <Grid ColumnDefinitions="150,220">
+                                <TextBlock Text="Phone" VerticalAlignment="Center"/>
+                                <TextBox Grid.Column="1"
+                                         Text="{Binding OwnersTab.Filters.Fields[2].Value}" />
+                            </Grid>
+
+                            <Grid ColumnDefinitions="150,220">
+                                <TextBlock Text="Created Date" VerticalAlignment="Center"/>
+                                <DatePicker Grid.Column="1"
+                                            SelectedDate="{Binding OwnersTab.Filters.Fields[3].Value}" />
+                            </Grid>
+                        </StackPanel>
+                    </Border>
+
+                    <Button Grid.Row="1"
+                            Content="Search"
+                            Width="120"
+                            HorizontalAlignment="Left"
+                            Margin="0,0,0,10"
+                            Command="{Binding OwnersTab.SearchCommand}" />
+
+                    <DataGrid Grid.Row="2"
+                              ItemsSource="{Binding OwnersTab.Results}"
+                              AutoGenerateColumns="True"
+                              IsReadOnly="True" />
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="Pets">
+                <Grid RowDefinitions="Auto,Auto,*" Margin="10">
+                    <Border BorderThickness="1" Padding="10" Margin="0,0,0,10">
+                        <StackPanel Spacing="8">
+                            <TextBlock Text="Filters" FontWeight="Bold" Margin="0,0,0,6"/>
+
+                            <Grid ColumnDefinitions="150,220">
+                                <TextBlock Text="Name" VerticalAlignment="Center"/>
+                                <TextBox Grid.Column="1"
+                                         Text="{Binding PetsTab.Filters.Fields[0].Value}" />
+                            </Grid>
+
+                            <Grid ColumnDefinitions="150,220">
+                                <TextBlock Text="Species" VerticalAlignment="Center"/>
+                                <ComboBox Grid.Column="1"
+                                          ItemsSource="{Binding PetsTab.Filters.Fields[1].Options}"
+                                          SelectedItem="{Binding PetsTab.Filters.Fields[1].Value}" />
+                            </Grid>
+
+                            <Grid ColumnDefinitions="150,220">
+                                <TextBlock Text="Gender" VerticalAlignment="Center"/>
+                                <ComboBox Grid.Column="1"
+                                          ItemsSource="{Binding PetsTab.Filters.Fields[2].Options}"
+                                          SelectedItem="{Binding PetsTab.Filters.Fields[2].Value}" />
+                            </Grid>
+
+                            <Grid ColumnDefinitions="150,220">
+                                <TextBlock Text="Date Of Birth" VerticalAlignment="Center"/>
+                                <DatePicker Grid.Column="1"
+                                            SelectedDate="{Binding PetsTab.Filters.Fields[3].Value}" />
+                            </Grid>
+                        </StackPanel>
+                    </Border>
+
+                    <Button Grid.Row="1"
+                            Content="Search"
+                            Width="120"
+                            HorizontalAlignment="Left"
+                            Margin="0,0,0,10"
+                            Command="{Binding PetsTab.SearchCommand}" />
+
+                    <DataGrid Grid.Row="2"
+                              ItemsSource="{Binding PetsTab.Results}"
+                              AutoGenerateColumns="True"
+                              IsReadOnly="True" />
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="Appointments">
+                <Grid RowDefinitions="Auto,Auto,*" Margin="10">
+                    <Border BorderThickness="1" Padding="10" Margin="0,0,0,10">
+                        <StackPanel Spacing="8">
+                            <TextBlock Text="Filters" FontWeight="Bold" Margin="0,0,0,6"/>
+
+                            <Grid ColumnDefinitions="150,220">
+                                <TextBlock Text="Appointment Date" VerticalAlignment="Center"/>
+                                <DatePicker Grid.Column="1"
+                                            SelectedDate="{Binding AppointmentsTab.Filters.Fields[0].Value}" />
+                            </Grid>
+
+                            <Grid ColumnDefinitions="150,220">
+                                <TextBlock Text="Reason" VerticalAlignment="Center"/>
+                                <TextBox Grid.Column="1"
+                                         Text="{Binding AppointmentsTab.Filters.Fields[1].Value}" />
+                            </Grid>
+
+                            <Grid ColumnDefinitions="150,220">
+                                <TextBlock Text="Vet Name" VerticalAlignment="Center"/>
+                                <TextBox Grid.Column="1"
+                                         Text="{Binding AppointmentsTab.Filters.Fields[2].Value}" />
+                            </Grid>
+
+                            <Grid ColumnDefinitions="150,220">
+                                <TextBlock Text="Status" VerticalAlignment="Center"/>
+                                <ComboBox Grid.Column="1"
+                                          ItemsSource="{Binding AppointmentsTab.Filters.Fields[3].Options}"
+                                          SelectedItem="{Binding AppointmentsTab.Filters.Fields[3].Value}" />
+                            </Grid>
+                        </StackPanel>
+                    </Border>
+
+                    <Button Grid.Row="1"
+                            Content="Search"
+                            Width="120"
+                            HorizontalAlignment="Left"
+                            Margin="0,0,0,10"
+                            Command="{Binding AppointmentsTab.SearchCommand}" />
+
+                    <DataGrid Grid.Row="2"
+                              ItemsSource="{Binding AppointmentsTab.Results}"
+                              AutoGenerateColumns="True"
+                              IsReadOnly="True" />
+                </Grid>
+            </TabItem>
+
+        </TabControl>
+
+        <Border Grid.Row="1" BorderThickness="1,1,0,0" Padding="10">
+            <Grid ColumnDefinitions="*,Auto">
+                <TextBlock Text="{Binding StatusMessage}" />
+                <TextBlock Grid.Column="1"
+                           Text="{Binding CurrentDatabase, StringFormat='Database: {0}'}" />
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
