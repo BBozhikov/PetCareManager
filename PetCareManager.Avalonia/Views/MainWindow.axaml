@@ -2,6 +2,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:controls="using:PetCareManager.Avalonia.Controls"
         x:Class="PetCareManager.Avalonia.Views.MainWindow"
         x:CompileBindings="False"
         mc:Ignorable="d"
@@ -17,39 +18,14 @@
                     <Border BorderThickness="1" Padding="10" Margin="0,0,0,10">
                         <StackPanel Spacing="8">
                             <TextBlock Text="Filters" FontWeight="Bold" Margin="0,0,0,6"/>
-
-                            <Grid ColumnDefinitions="150,220">
-                                <TextBlock Text="First Name" VerticalAlignment="Center"/>
-                                <TextBox Grid.Column="1"
-                                         Text="{Binding OwnersTab.Filters.Fields[0].Value}" />
-                            </Grid>
-
-                            <Grid ColumnDefinitions="150,220">
-                                <TextBlock Text="Last Name" VerticalAlignment="Center"/>
-                                <TextBox Grid.Column="1"
-                                         Text="{Binding OwnersTab.Filters.Fields[1].Value}" />
-                            </Grid>
-
-                            <Grid ColumnDefinitions="150,220">
-                                <TextBlock Text="Phone" VerticalAlignment="Center"/>
-                                <TextBox Grid.Column="1"
-                                         Text="{Binding OwnersTab.Filters.Fields[2].Value}" />
-                            </Grid>
-
-                            <Grid ColumnDefinitions="150,220">
-                                <TextBlock Text="Created Date" VerticalAlignment="Center"/>
-                                <DatePicker Grid.Column="1"
-                                            SelectedDate="{Binding OwnersTab.Filters.Fields[3].Value}" />
-                            </Grid>
+                            <controls:DynamicFilterControl DataContext="{Binding OwnersTab.Filters}" />
                         </StackPanel>
                     </Border>
 
-                    <Button Grid.Row="1"
-                            Content="Search"
-                            Width="120"
-                            HorizontalAlignment="Left"
-                            Margin="0,0,0,10"
-                            Command="{Binding OwnersTab.SearchCommand}" />
+                    <StackPanel Grid.Row="1" Orientation="Horizontal" Spacing="10" Margin="0,0,0,10">
+                        <Button Content="Search" Width="120" Command="{Binding OwnersTab.SearchCommand}" />
+                        <Button Content="Clear Filters" Width="120" Command="{Binding OwnersTab.Filters.ClearCommand}" />
+                    </StackPanel>
 
                     <DataGrid Grid.Row="2"
                               ItemsSource="{Binding OwnersTab.Results}"
@@ -63,41 +39,18 @@
                     <Border BorderThickness="1" Padding="10" Margin="0,0,0,10">
                         <StackPanel Spacing="8">
                             <TextBlock Text="Filters" FontWeight="Bold" Margin="0,0,0,6"/>
-
-                            <Grid ColumnDefinitions="150,220">
-                                <TextBlock Text="Name" VerticalAlignment="Center"/>
-                                <TextBox Grid.Column="1"
-                                         Text="{Binding PetsTab.Filters.Fields[0].Value}" />
-                            </Grid>
-
-                            <Grid ColumnDefinitions="150,220">
-                                <TextBlock Text="Species" VerticalAlignment="Center"/>
-                                <ComboBox Grid.Column="1"
-                                          ItemsSource="{Binding PetsTab.Filters.Fields[1].Options}"
-                                          SelectedItem="{Binding PetsTab.Filters.Fields[1].Value}" />
-                            </Grid>
-
-                            <Grid ColumnDefinitions="150,220">
-                                <TextBlock Text="Gender" VerticalAlignment="Center"/>
-                                <ComboBox Grid.Column="1"
-                                          ItemsSource="{Binding PetsTab.Filters.Fields[2].Options}"
-                                          SelectedItem="{Binding PetsTab.Filters.Fields[2].Value}" />
-                            </Grid>
-
-                            <Grid ColumnDefinitions="150,220">
-                                <TextBlock Text="Date Of Birth" VerticalAlignment="Center"/>
-                                <DatePicker Grid.Column="1"
-                                            SelectedDate="{Binding PetsTab.Filters.Fields[3].Value}" />
-                            </Grid>
+                            <controls:DynamicFilterControl DataContext="{Binding PetsTab.Filters}" />
                         </StackPanel>
                     </Border>
 
-                    <Button Grid.Row="1"
-                            Content="Search"
-                            Width="120"
-                            HorizontalAlignment="Left"
-                            Margin="0,0,0,10"
-                            Command="{Binding PetsTab.SearchCommand}" />
+                    <StackPanel Grid.Row="1" Orientation="Horizontal" Spacing="10" Margin="0,0,0,10">
+                        <Button Content="Search"
+                                Width="120"
+                                Command="{Binding PetsTab.SearchCommand}" />
+                        <Button Content="Clear Filters"
+                                Width="120"
+                                Command="{Binding PetsTab.Filters.ClearCommand}" />
+                    </StackPanel>
 
                     <DataGrid Grid.Row="2"
                               ItemsSource="{Binding PetsTab.Results}"
@@ -111,40 +64,18 @@
                     <Border BorderThickness="1" Padding="10" Margin="0,0,0,10">
                         <StackPanel Spacing="8">
                             <TextBlock Text="Filters" FontWeight="Bold" Margin="0,0,0,6"/>
-
-                            <Grid ColumnDefinitions="150,220">
-                                <TextBlock Text="Appointment Date" VerticalAlignment="Center"/>
-                                <DatePicker Grid.Column="1"
-                                            SelectedDate="{Binding AppointmentsTab.Filters.Fields[0].Value}" />
-                            </Grid>
-
-                            <Grid ColumnDefinitions="150,220">
-                                <TextBlock Text="Reason" VerticalAlignment="Center"/>
-                                <TextBox Grid.Column="1"
-                                         Text="{Binding AppointmentsTab.Filters.Fields[1].Value}" />
-                            </Grid>
-
-                            <Grid ColumnDefinitions="150,220">
-                                <TextBlock Text="Vet Name" VerticalAlignment="Center"/>
-                                <TextBox Grid.Column="1"
-                                         Text="{Binding AppointmentsTab.Filters.Fields[2].Value}" />
-                            </Grid>
-
-                            <Grid ColumnDefinitions="150,220">
-                                <TextBlock Text="Status" VerticalAlignment="Center"/>
-                                <ComboBox Grid.Column="1"
-                                          ItemsSource="{Binding AppointmentsTab.Filters.Fields[3].Options}"
-                                          SelectedItem="{Binding AppointmentsTab.Filters.Fields[3].Value}" />
-                            </Grid>
+                            <controls:DynamicFilterControl DataContext="{Binding AppointmentsTab.Filters}" />
                         </StackPanel>
                     </Border>
 
-                    <Button Grid.Row="1"
-                            Content="Search"
-                            Width="120"
-                            HorizontalAlignment="Left"
-                            Margin="0,0,0,10"
-                            Command="{Binding AppointmentsTab.SearchCommand}" />
+                    <StackPanel Grid.Row="1" Orientation="Horizontal" Spacing="10" Margin="0,0,0,10">
+                        <Button Content="Search"
+                                Width="120"
+                                Command="{Binding AppointmentsTab.SearchCommand}" />
+                        <Button Content="Clear Filters"
+                                Width="120"
+                                Command="{Binding AppointmentsTab.Filters.ClearCommand}" />
+                    </StackPanel>
 
                     <DataGrid Grid.Row="2"
                               ItemsSource="{Binding AppointmentsTab.Results}"

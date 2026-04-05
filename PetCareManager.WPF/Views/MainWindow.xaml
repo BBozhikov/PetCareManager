@@ -56,13 +56,16 @@
                         <controls:DynamicFilterControl DataContext="{Binding PetsTab.Filters}" />
                     </GroupBox>
 
-                    <Button Grid.Row="1"
-                            Content="Search"
-                            Width="120"
-                            Height="35"
-                            HorizontalAlignment="Left"
-                            Margin="0,0,0,10"
-                            Command="{Binding PetsTab.SearchCommand}" />
+                    <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,10">
+                        <Button Content="Search"
+                                Width="120" Height="35"
+                                Margin="0,0,10,0"
+                                Command="{Binding PetsTab.SearchCommand}" />
+
+                        <Button Content="Clear Filters"
+                                Width="120" Height="35"
+                                Command="{Binding PetsTab.Filters.ClearCommand}" />
+                    </StackPanel>
 
                     <DataGrid Grid.Row="2"
                               ItemsSource="{Binding PetsTab.Results}"
@@ -83,13 +86,16 @@
                         <controls:DynamicFilterControl DataContext="{Binding AppointmentsTab.Filters}" />
                     </GroupBox>
 
-                    <Button Grid.Row="1"
-                            Content="Search"
-                            Width="120"
-                            Height="35"
-                            HorizontalAlignment="Left"
-                            Margin="0,0,0,10"
-                            Command="{Binding AppointmentsTab.SearchCommand}" />
+                    <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,10">
+                        <Button Content="Search"
+                                Width="120" Height="35"
+                                Margin="0,0,10,0"
+                                Command="{Binding AppointmentsTab.SearchCommand}" />
+
+                        <Button Content="Clear Filters"
+                                Width="120" Height="35"
+                                Command="{Binding AppointmentsTab.Filters.ClearCommand}" />
+                    </StackPanel>
 
                     <DataGrid Grid.Row="2"
                               ItemsSource="{Binding AppointmentsTab.Results}"

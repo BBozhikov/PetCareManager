@@ -23,7 +23,7 @@ namespace PetCareManager.Avalonia
             {
                 DisableAvaloniaDataAnnotationValidation();
 
-                DatabaseProvider provider = DatabaseProvider.SQLite; // here we change the provider under discussion
+                DatabaseProvider provider = DatabaseProvider.SqlServer; // here we change the provider under discussion
 
                 var factory = new RepositoryFactory(provider);
 

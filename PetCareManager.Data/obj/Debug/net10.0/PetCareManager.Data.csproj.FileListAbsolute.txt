@@ -15,3 +15,4 @@ C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\obj\De
 C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\obj\Debug\net10.0\ref\PetCareManager.Data.dll
 C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\bin\Debug\net10.0\PetCareManager.Data.runtimeconfig.json
 C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\obj\Debug\net10.0\PetCareManager.Data.genruntimeconfig.cache
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Data\obj\Debug\net10.0\PetCareManager.Data.sourcelink.json

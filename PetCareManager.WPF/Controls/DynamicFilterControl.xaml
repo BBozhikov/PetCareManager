@@ -19,16 +19,13 @@
                                Text="{Binding DisplayName}" />
 
                     <Grid Grid.Column="1">
-                        <!-- Text -->
                         <TextBox x:Name="TextInput"
                                  Text="{Binding Value, UpdateSourceTrigger=PropertyChanged}" />
 
-                        <!-- Date -->
                         <DatePicker x:Name="DateInput"
                                     SelectedDate="{Binding Value, UpdateSourceTrigger=PropertyChanged}"
                                     Visibility="Collapsed" />
 
-                        <!-- Enum -->
                         <ComboBox x:Name="EnumInput"
                                   ItemsSource="{Binding Options}"
                                   SelectedItem="{Binding Value, UpdateSourceTrigger=PropertyChanged}"

@@ -9,3 +9,4 @@ C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\obj\De
 C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\obj\Debug\net10.0\refint\PetCareManager.Core.dll
 C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\obj\Debug\net10.0\PetCareManager.Core.pdb
 C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\obj\Debug\net10.0\ref\PetCareManager.Core.dll
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.Core\obj\Debug\net10.0\PetCareManager.Core.sourcelink.json

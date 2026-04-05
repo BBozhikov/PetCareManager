@@ -1,25 +1,24 @@
-﻿using System.Linq;
-using PetCareManager.Core.Filters;
-using PetCareManager.Core.Models;
+﻿using PetCareManager.Core.Filters;
 using PetCareManager.Core.Interfaces;
+using PetCareManager.Core.Models;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace PetCareManager.Data.SQLite
+namespace PetCareManager.Data.Repositories
 {
-    public class SQLiteOwnerRepository : IOwnerRepository
+    public class OwnerRepository : IOwnerRepository
     {
         private readonly PetCareManagerDbContext _context;
 
-        public SQLiteOwnerRepository(PetCareManagerDbContext context)
+        public OwnerRepository(PetCareManagerDbContext context)
         {
             _context = context;
         }
 
         public IEnumerable<Owner> Search(SearchRequest search)
         {
-            IEnumerable<Owner> query = _context.Owners;
+            IQueryable<Owner> query = _context.Owners; // its possible to make it IEnumerable
 
             foreach (var filter in search.Filters)
             {
@@ -41,9 +40,10 @@ namespace PetCareManager.Data.SQLite
                     var value = filter.Value.ToString()!;
                     query = query.Where(o => o.Phone.Contains(value));
                 }
-                else if (filter.PropertyName == "CreatedDate" && filter.Value is DateTime createdDate)
+                else if (filter.PropertyName == "CreatedDate")
                 {
-                    query = query.Where(o => o.CreatedDate.Date == createdDate.Date);
+                    var date = QueryHelpers.ExtractDate(filter.Value);
+                    query = query.Where(o => o.CreatedDate.Date == date);
                 }
 
             }

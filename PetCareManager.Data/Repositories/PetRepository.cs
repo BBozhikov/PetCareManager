@@ -1,18 +1,18 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using PetCareManager.Core.Enums;
+﻿using PetCareManager.Core.Enums;
 using PetCareManager.Core.Filters;
-using PetCareManager.Core.Models;
 using PetCareManager.Core.Interfaces;
+using PetCareManager.Core.Models;
+using System;
+using System.Collections.Generic;
+using System.Text;
 
-namespace PetCareManager.Data.SqlServer
+namespace PetCareManager.Data.Repositories
 {
-    public class SqlServerPetRepository : IPetRepository
+    public class PetRepository : IPetRepository
     {
         private readonly PetCareManagerDbContext _context;
 
-        public SqlServerPetRepository(PetCareManagerDbContext context)
+        public PetRepository(PetCareManagerDbContext context)
         {
             _context = context;
         }
@@ -46,10 +46,11 @@ namespace PetCareManager.Data.SqlServer
                         query = query.Where(p => p.Gender == gender);
                     }
                 }
-                else if (filter.PropertyName == "DateOfBirth" && filter.Value is DateTime dateOfBirth)
+                else if (filter.PropertyName == "DateOfBirth")
                 {
+                    var date = QueryHelpers.ExtractDate(filter.Value);
                     query = query.Where(p => p.DateOfBirth.HasValue &&
-                                             p.DateOfBirth.Value.Date == dateOfBirth.Date);
+                                             p.DateOfBirth.Value.Date == date);
                 }
             }
 

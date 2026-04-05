@@ -29,8 +29,4 @@
     <ProjectReference Include="..\PetCareManager.Core\PetCareManager.Core.csproj" />
     <ProjectReference Include="..\PetCareManager.Data\PetCareManager.Data.csproj" />
   </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="Controls\" />
-  </ItemGroup>
 </Project>

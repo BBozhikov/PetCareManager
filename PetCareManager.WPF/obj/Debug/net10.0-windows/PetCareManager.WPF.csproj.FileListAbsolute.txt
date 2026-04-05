@@ -104,3 +104,4 @@ C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.WPF\obj\Deb
 C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.WPF\obj\Debug\net10.0-windows\Controls\DynamicFilterControl.baml
 C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.WPF\obj\Debug\net10.0-windows\Controls\DynamicFilterControl.g.cs
 C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.WPF\obj\Debug\net10.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\bojid\Desktop\semester 6\пс\PetCareManager\PetCareManager.WPF\obj\Debug\net10.0-windows\PetCareManager.WPF.sourcelink.json

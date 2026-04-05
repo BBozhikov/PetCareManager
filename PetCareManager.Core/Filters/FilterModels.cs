@@ -12,7 +12,7 @@ namespace PetCareManager.Core.Filters
         Enum
     }
 
-    public class FilterField : BaseViewModel // just to delete automatically 
+    public class FilterField : BaseViewModel // just to delete automatically when pressing the button
     {
         private object? _value;
         public string PropertyName { get; set; } = string.Empty;

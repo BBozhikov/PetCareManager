@@ -1,8 +1,9 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Storage;
 using PetCareManager.Core.Interfaces;
-using PetCareManager.Data.SQLite;
-using PetCareManager.Data.SqlServer;
+using PetCareManager.Data.Repositories;
+//using PetCareManager.Data.SQLite;
+//using PetCareManager.Data.SqlServer;
 using System;
 
 namespace PetCareManager.Data
@@ -54,34 +55,37 @@ namespace PetCareManager.Data
         public IOwnerRepository CreateOwnerRepository()
         {
             var context = GetOrCreateDbContext();
-            return _databaseProvider switch
-            {
-                DatabaseProvider.SQLite => new SQLiteOwnerRepository(context),
-                 DatabaseProvider.SqlServer => new SqlServerOwnerRepository(context),
-                _ => throw new NotSupportedException()
-            };
+            return new OwnerRepository(context);
+            //return _databaseProvider switch
+            //{
+            //    DatabaseProvider.SQLite => new SQLiteOwnerRepository(context),
+            //     DatabaseProvider.SqlServer => new SqlServerOwnerRepository(context),
+            //    _ => throw new NotSupportedException()
+            //};
         }
 
         public IPetRepository CreatePetRepository()
         {
             var context = GetOrCreateDbContext();
-            return _databaseProvider switch
-            {
-                DatabaseProvider.SQLite => new SQLitePetRepository(context),
-                 DatabaseProvider.SqlServer => new SqlServerPetRepository(context),
-                _ => throw new NotSupportedException()
-            };
+            return new PetRepository(context);
+            //return _databaseProvider switch
+            //{
+            //    DatabaseProvider.SQLite => new SQLitePetRepository(context),
+            //     DatabaseProvider.SqlServer => new SqlServerPetRepository(context),
+            //    _ => throw new NotSupportedException()
+            //};
         }
 
         public IAppointmentsRepository CreateAppointmentRepository()
         {
             var context = GetOrCreateDbContext();
-            return _databaseProvider switch
-            {
-                DatabaseProvider.SQLite => new SQLiteAppointmentRepository(context),
-                 DatabaseProvider.SqlServer => new SqlServerAppointmentRepository(context),
-                _ => throw new NotSupportedException()
-            };
+            return new AppointmentRepository(context);
+            //return _databaseProvider switch
+            //{
+            //    DatabaseProvider.SQLite => new SQLiteAppointmentRepository(context),
+            //     DatabaseProvider.SqlServer => new SqlServerAppointmentRepository(context),
+            //    _ => throw new NotSupportedException()
+            //};
         }
     }
 }

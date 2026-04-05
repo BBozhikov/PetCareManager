@@ -26,5 +26,8 @@ build_property.EnableCodeStyleSeverity =
 [C:/Users/bojid/Desktop/semester 6/пс/PetCareManager/PetCareManager.Avalonia/App.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
+[C:/Users/bojid/Desktop/semester 6/пс/PetCareManager/PetCareManager.Avalonia/Controls/DynamicFilterControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
 [C:/Users/bojid/Desktop/semester 6/пс/PetCareManager/PetCareManager.Avalonia/Views/MainWindow.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
