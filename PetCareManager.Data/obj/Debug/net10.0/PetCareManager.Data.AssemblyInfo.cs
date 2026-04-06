@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PetCareManager.Data")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e3e0bb6217a54c806f000140cd80a6c7f151b945")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+42b4c98099d021d11d917fb568b8d16eb410dd13")]
 [assembly: System.Reflection.AssemblyProductAttribute("PetCareManager.Data")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PetCareManager.Data")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -110,8 +110,7 @@
               "RelativeToolTip": "PetCareManager.Avalonia\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T11:05:17.779Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-06T11:05:17.779Z"
             },
             {
               "$type": "Document",
@@ -122,8 +121,7 @@
               "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.WPF\\Controls\\DynamicFilterControl.xaml",
               "RelativeToolTip": "PetCareManager.WPF\\Controls\\DynamicFilterControl.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-06T11:02:02.74Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-06T11:02:02.74Z"
             },
             {
               "$type": "Document",
@@ -133,7 +131,7 @@
               "RelativeDocumentMoniker": "PetCareManager.Data\\Repositories\\AppointmentRepository.cs",
               "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Data\\Repositories\\AppointmentRepository.cs",
               "RelativeToolTip": "PetCareManager.Data\\Repositories\\AppointmentRepository.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAowBUAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAABcAAAAAAAAAAAAvwC0AAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-05T20:07:49.686Z",
               "EditorCaption": ""
@@ -147,8 +145,7 @@
               "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Avalonia\\Views\\MainWindow.axaml",
               "RelativeToolTip": "PetCareManager.Avalonia\\Views\\MainWindow.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-05T13:40:11.166Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-05T13:40:11.166Z"
             },
             {
               "$type": "Document",
@@ -159,8 +156,7 @@
               "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Avalonia\\Controls\\DynamicFilterControl.axaml",
               "RelativeToolTip": "PetCareManager.Avalonia\\Controls\\DynamicFilterControl.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-05T13:37:17.831Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-05T13:37:17.831Z"
             },
             {
               "$type": "Document",
@@ -170,10 +166,9 @@
               "RelativeDocumentMoniker": "PetCareManager.Data\\Repositories\\PetRepository.cs",
               "ToolTip": "C:\\Users\\bojid\\Desktop\\semester 6\\\u043F\u0441\\PetCareManager\\PetCareManager.Data\\Repositories\\PetRepository.cs",
               "RelativeToolTip": "PetCareManager.Data\\Repositories\\PetRepository.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwDIAAABGAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwBIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T20:07:41.788Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-05T20:07:41.788Z"
             },
             {
               "$type": "Document",
@@ -185,8 +180,7 @@
               "RelativeToolTip": "PetCareManager.Avalonia\\Controls\\DynamicFilterControl.axaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T13:37:17.772Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-05T13:37:17.772Z"
             },
             {
               "$type": "Document",
@@ -198,8 +192,7 @@
               "RelativeToolTip": "PetCareManager.Core\\Filters\\FilterModels.cs",
               "ViewState": "AgIAABIAAAAAAAAAAAAYwAgAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T19:21:07.012Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-05T19:21:07.012Z"
             },
             {
               "$type": "Document",
@@ -211,8 +204,7 @@
               "RelativeToolTip": "PetCareManager.Core\\ViewModels\\AppointmentsTabViewModel.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T22:04:02.611Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-05T22:04:02.611Z"
             },
             {
               "$type": "Document",
@@ -224,8 +216,7 @@
               "RelativeToolTip": "PetCareManager.Data\\Repositories\\ExtractDate.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T10:58:36.191Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-06T10:58:36.191Z"
             },
             {
               "$type": "Document",
@@ -237,8 +228,7 @@
               "RelativeToolTip": "PetCareManager.Data\\PetCareManagerDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T22:02:15.924Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-05T22:02:15.924Z"
             },
             {
               "$type": "Document",
@@ -250,8 +240,7 @@
               "RelativeToolTip": "PetCareManager.Core\\Commands\\RelayCommands.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T10:53:59.544Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-06T10:53:59.544Z"
             },
             {
               "$type": "Document",
@@ -263,8 +252,7 @@
               "RelativeToolTip": "PetCareManager.Data\\RepositoryFactory.cs",
               "ViewState": "AgIAAB8AAAAAAAAAAAAzwDwAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T21:21:27.367Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-05T21:21:27.367Z"
             },
             {
               "$type": "Document",
@@ -312,8 +300,7 @@
               "RelativeToolTip": "PetCareManager.Core\\ViewModels\\DynamicFiltersViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T19:20:46.338Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-05T19:20:46.338Z"
             },
             {
               "$type": "Document",

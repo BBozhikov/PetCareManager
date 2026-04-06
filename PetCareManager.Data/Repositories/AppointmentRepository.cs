@@ -36,14 +36,14 @@ namespace PetCareManager.Data.Repositories
                 {
                     query = query.Where(
                         a => !string.IsNullOrWhiteSpace(a.Reason) &&
-                        a.Reason.Contains(reason, StringComparison.OrdinalIgnoreCase));
+                        a.Reason.ToLower().Contains(reason.ToLower()));
                 }
 
                 if (filter.PropertyName == "VetName" && filter.Value is string vetName)
                 {
                     query = query.Where(
                         a => !string.IsNullOrWhiteSpace(a.VetName) &&
-                        a.VetName.Contains(vetName, StringComparison.OrdinalIgnoreCase));
+                        a.VetName.ToLower().Contains(vetName.ToLower()));
                 }
 
                 if (filter.PropertyName == "Status" && filter.Value is string statusText &&
